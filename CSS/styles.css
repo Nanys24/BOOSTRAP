@@ -1,0 +1,206 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-size: 16px;
+}
+
+
+.color-nav {
+    background-color: #6B4E71;
+}
+
+.a {
+    background-color: #C2B2B4;
+}
+
+.mi-nombre {
+    font-size: 60px;
+    color: white;
+    padding: 20px;
+}
+
+.sub-nombre {
+    color: white;
+    padding-bottom: 25px;
+}
+
+.accesorio {
+    background-color: black;
+    height: 2px;
+    width: 80px;
+}
+
+.pf {
+    font-size: 40px;
+    padding: 20px;
+}
+
+.ancho-texto {
+    max-width: 350px;
+    color: white;
+    text-align: left;
+    align-items: center;
+    display: flex;
+}
+
+.fondo-boton {
+    background-color: #C2B2B4;
+    width: 60px;
+}
+
+.form-control {
+    border: none;
+    border-bottom: 2px solid #C2B2B4;
+    border-radius: 0;
+}
+
+
+.card {
+    position: relative;
+    overflow: hidden;
+    transform: scale(1);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+
+.card img {
+    transition: transform 0.3s ease;
+}
+
+.card:hover img {
+    transform: scale(1.1);
+}
+
+
+.hover-card .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+    z-index: 1;
+}
+
+.hover-card:hover .overlay {
+    opacity: 1;
+}
+
+
+.cross {
+    color: white;
+    font-size: 2rem;
+    /* Ajustar tamaño */
+    font-weight: bold;
+}
+
+.line {
+    background-color: white;
+    height: 3px;
+    width: 100px;
+    margin-top: 20px;
+}
+
+.line-b {
+    background-color: black;
+    width: 100px;
+    height: 3px;
+    margin-top: 20px;
+}
+
+.Perfil {
+    width: 300px;
+    height: 300px;
+}
+
+.parrafo {
+    width: 400px;
+}
+
+.img-modal {
+    width: 200px;
+    height: 200px;
+}
+
+.btn_cv {
+    border-radius: 2px;
+    border-color: white;
+}
+
+.descarga {
+    height: 20px;
+    width: 20px;
+}
+
+.fondo {
+    background-color: rosybrown;
+}
+
+
+
+.fondo_footer {
+    background-color: slategrey;
+}
+
+.redes {
+    width: 30px;
+    height: 30px;
+    margin: 5px;
+}
+
+
+.btn-site {
+    background-color: #6B4E71;
+    color: white;
+    border: 2px solid transparent;
+    padding: 10px 20px;
+    font-size: 16px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.btn-site:hover {
+    background-color: #C2B2B4;
+    color: #6B4E71;
+    border-color: #6B4E71;
+    transform: scale(1.05);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+
+
+
+form {
+    margin: 0 auto;
+    max-width: 375px;
+    text-align: center;
+}
+
+.bg-footer {
+    background-color: #53687E;
+}
+
+
+/* Media query para pantallas más grandes */
+@media (min-width: 600px) {
+    form {
+        margin-left: 100px;
+        text-align: left;
+    }
+}
